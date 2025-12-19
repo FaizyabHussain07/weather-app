@@ -1,0 +1,30 @@
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --info-color: #17a2b8;
+}
+
+body {
+    background-color: #f8f9fa;
+}
+
+.hero-section {
+    background: linear-gradient(45deg, var(--primary-color) 0%, #00c6ff 100%);
+    color: white;
+    padding: 120px 0;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.section-padding {
+    padding: 60px 0;
+}
+
+.card-weather {
+    transition: transform 0.3s ease-in-out;
+}
+
+.card-weather:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
